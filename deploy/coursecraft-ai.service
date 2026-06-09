@@ -1,0 +1,19 @@
+[Unit]
+Description=CourseCraft AI — Telegram + VK + Streamlit
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/opt/coursecraft-ai
+Environment=PYTHONPATH=/opt/coursecraft-ai
+EnvironmentFile=/opt/coursecraft-ai/.env
+ExecStart=/opt/coursecraft-ai/venv/bin/python -m run_all
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=coursecraft-ai
+
+[Install]
+WantedBy=multi-user.target

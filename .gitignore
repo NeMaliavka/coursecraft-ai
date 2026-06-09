@@ -1,0 +1,52 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+*.egg
+
+# ===== Virtual environments =====
+.venv/
+venv/
+env/
+ENV/
+
+# ===== Secrets / config =====
+.env
+.env.*
+!.env.example
+
+# ===== IDE / editors =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ===== Project-specific =====
+# Raw pipeline artifacts (generated at runtime, do not commit)
+data/raw/
+data/tz/
+data/structures/
+data/quality/
+data/auth_bindings.json
+# Keep example whitelist
+!data/allowed_emails.txt
+
+# Logs and temp files
+*.log
+
+# Local Claude Code settings (personal)
+.claude/settings.local.json

@@ -1,0 +1,5 @@
+# Add one email per line
+# Example whitelist — replace with your own emails
+methodist@example.com
+test@example.com
+user@example.com

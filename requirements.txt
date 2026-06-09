@@ -1,0 +1,38 @@
+# --- Core ---
+python-dotenv>=1.0.0
+pydantic>=2.13.0
+aiohttp>=3.13.5
+aiofiles>=23.0.0
+
+# --- LLM / AI ---
+anthropic>=0.30.0
+openai>=1.30.0
+httpx>=0.27.0
+ollama>=0.3.0
+
+# --- Telegram Bot ---
+aiogram>=3.0.0
+
+# --- VK Bot ---
+vkbottle>=4.3.0
+
+# --- Web App ---
+streamlit>=1.35.0
+
+# --- Document Parsing ---
+PyPDF2>=3.0.0
+python-docx>=1.1.0
+
+# --- Audio / Video ---
+openai-whisper>=20231117
+ffmpeg-python>=0.2.0
+
+# --- Notion API ---
+notion-client>=2.2.0
+
+# --- Utilities ---
+python-slugify>=8.0.0
+
+# --- Testing ---
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
